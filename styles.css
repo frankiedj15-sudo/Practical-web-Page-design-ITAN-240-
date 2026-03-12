@@ -1,0 +1,82 @@
+/* page styling */
+body { 
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f0;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* All content centered */
+}
+
+header {
+    background-color: #e0f0e0;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #c5d8c5;
+}
+
+header h1 img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+header h2 {
+    font-size: 1.3rem;
+    color: #2f4f2f;
+    margin-top: 10px;
+    font-weight: normal;
+}
+
+/* Shared table styling */
+.menu-table {
+    border: 1px solid #000;
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 8px;
+    text-align: left;
+}
+
+/* Shared header styling */
+.menu-table thead {
+    background-color: #333;
+    color: white;
+}
+
+/* Shared body styling */
+.menu-table tbody {
+    background-color: #222;
+    color: #FFD700;
+}
+
+/* Captions */
+.menu-table caption {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Hot Drinks caption color */
+.hot-drinks caption {
+    color: blue;
+}
+
+/* Iced Drinks caption color */
+.iced-drinks caption {
+    color: #1e90ff;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 40px;
+    padding: 20px 10px;
+}
